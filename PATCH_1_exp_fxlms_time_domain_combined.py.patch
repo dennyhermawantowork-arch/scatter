@@ -1,0 +1,6 @@
+plot_pos(pos, config_sfe, ConfigPlotPos(), None, show=True)
+        plt.show()
+=======
+        # Always plot pos regardless of USE_SCATTERING
+        plot_pos(pos, config_sfe, ConfigPlotPos(), output_dir / "pos_before_simulation_sfe.png", show=True)
+        plt.show()
